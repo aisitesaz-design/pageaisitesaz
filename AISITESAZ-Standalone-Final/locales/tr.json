@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "code": "tr",
+    "dir": "ltr",
+    "native": "Türkçe",
+    "label": "Turkish",
+    "dateLocale": "tr-TR"
+  },
+  "site": {
+    "brand": "AISITESAZ",
+    "tagline": "Web Tasarım ve Geliştirme",
+    "slogan": "Yapay Zekâ ile Web Tasarımcısı"
+  },
+  "page": {
+    "home": {
+      "title": "AISITESAZ — Yapay Zekâ ile Web Tasarımcısı",
+      "desc": "Amirali Eftekharisisi'den profesyonel web tasarım ve ön yüz geliştirme — yapay zekânın gücüyle modern, yüksek performanslı web siteleri."
+    },
+    "about": {
+      "title": "Hakkımda — AISITESAZ",
+      "desc": "Yaratıcılığı, kodu ve yapay zekâyı bir araya getiren web tasarımcısı ve ön yüz geliştiricisi Amirali Eftekharisisi ile tanışın."
+    },
+    "portfolio": {
+      "title": "Portföy — AISITESAZ",
+      "desc": "Seçilmiş web sitesi projeleri: restoran, seyahat, mücevher, lüks saat, parfüm ve güzellik."
+    },
+    "skills": {
+      "title": "Yetenekler — AISITESAZ",
+      "desc": "HTML5, CSS3, JavaScript, Python, SEO, UI/UX, WordPress ve yapay zekâ araçları."
+    },
+    "articles": {
+      "title": "Makaleler — AISITESAZ",
+      "desc": "Yapay zekâ, ön yüz geliştirme, SEO ve modern web tasarımı üzerine yazılar."
+    },
+    "contact": {
+      "title": "İletişim — AISITESAZ",
+      "desc": "Birlikte harika bir şey inşa edelim. Bir sonraki projeniz için bana ulaşın."
+    },
+    "project": {
+      "title": "Proje — AISITESAZ",
+      "desc": "Proje ayrıntıları."
+    },
+    "article": {
+      "title": "Makale — AISITESAZ",
+      "desc": "Makale ayrıntıları."
+    }
+  },
+  "a11y": {
+    "skip": "İçeriğe geç",
+    "menu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "language": "Dili değiştir",
+    "theme": "Koyu ve açık tema arasında geçiş yap",
+    "toDark": "Koyu temaya geç",
+    "toLight": "Açık temaya geç",
+    "home": "AISITESAZ — ana sayfa",
+    "mainNav": "Ana gezinme",
+    "social": "Sosyal medya bağlantıları",
+    "selected": "Seçili",
+    "flag": "Bayrak"
+  },
+  "gate": {
+    "title": "Dilinizi seçin",
+    "subtitle": "Web sitesini görüntülemek istediğiniz dili seçin.",
+    "continue": "Devam Et",
+    "hint": "Dili istediğiniz zaman sayfanın üst kısmından değiştirebilirsiniz."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımda",
+    "portfolio": "Portföy",
+    "skills": "Yetenekler",
+    "articles": "Makaleler",
+    "contact": "İletişim",
+    "talk": "Konuşalım"
+  },
+  "hero": {
+    "eyebrow": "YARATICI ZİHİNLER • AKILLI ÇÖZÜMLER",
+    "hi": "Merhaba, ben",
+    "name": "Amirali Eftekharisisi",
+    "title": "Web Tasarımcısı ve Ön Yüz Geliştirici",
+    "desc": "Yapay zekânın ve en yeni teknolojilerin gücüyle modern, yüksek performanslı web siteleri tasarlıyorum.",
+    "cta1": "Portföyümü Gör",
+    "cta2": "Daha Fazla Bilgi",
+    "alt": "Gece şehrine bakan karanlık bir çalışma alanında bir web tasarımcısı ve fütüristik yapay zekâ robot asistanı, yanında parlayan cam AISITESAZ ekranı"
+  },
+  "stats": {
+    "clients": "Dünya Çapında Müşteri",
+    "projects": "Tamamlanan Proje",
+    "years": "Yıllık Deneyim",
+    "satisfaction": "Müşteri Memnuniyeti"
+  },
+  "sections": {
+    "portfolio": {
+      "eyebrow": "Seçili işler",
+      "title": "Portföyüm",
+      "desc": "Kimlik, performans ve ayrıntıya odaklanarak hazırlanmış web sitelerinden bir seçki.",
+      "all": "Tüm Projeleri Gör"
+    },
+    "skills": {
+      "eyebrow": "Uzmanlık",
+      "title": "Yetenekler ve Teknolojiler",
+      "desc": "Fikirleri özenli dijital ürünlere dönüştürmek için kullandığım araçlar ve alanlar.",
+      "all": "Tüm Yetenekleri Keşfet",
+      "level": "Yetkinlik"
+    },
+    "articles": {
+      "eyebrow": "Günlük",
+      "title": "Son Makaleler",
+      "desc": "Yapay zekâ, ön yüz geliştirme, SEO ve modern tasarım üzerine notlar.",
+      "all": "Tüm Makaleleri Gör"
+    },
+    "pricing": {
+      "eyebrow": "Hizmetler ve fiyatlar",
+      "title": "Paketinizi Seçin",
+      "desc": "Projenizin her aşaması için esnek seçenekler."
+    },
+    "social": {
+      "eyebrow": "Bağlantıda kalın",
+      "title": "Beni Takip Edin",
+      "desc": "Beni favori platformlarınızda bulabilirsiniz."
+    }
+  },
+  "project": {
+    "view": "Projeyi Gör",
+    "back": "Portföye dön",
+    "category": "Kategori",
+    "overview": "Genel Bakış",
+    "delivered": "Teslim edilenler",
+    "deliveredItems": [
+      "Görsel kimlik ve yerleşim tasarımı",
+      "Duyarlı ön yüz geliştirme",
+      "Performans ve SEO temelleri"
+    ],
+    "note": "Gösterilen görsel, bu proje kategorisinin sanatsal bir temsilidir; canlı web sitesinin birebir ekran görüntüsü değildir.",
+    "cta": "Benzer bir proje başlat",
+    "more": "Diğer projeler"
+  },
+  "projects": {
+    "lazat": {
+      "title": "Lezzet Yemekleri",
+      "tag": "Restoran",
+      "desc": "Şık menüsü ve güçlü çevrimiçi varlığıyla iştah açan bir restoran sitesi.",
+      "long": "Sıcak ve seçkin bir restoran deneyimi: zengin görsel menü, rezervasyona hazır yerleşim ve her yemeği özel gösteren bir tipografi sistemi — her cihazda hızlı."
+    },
+    "travel": {
+      "title": "Dünyan Seni Bekliyor",
+      "tag": "Seyahat ve Göç",
+      "desc": "Ziyaretçiyi adım adım yönlendiren güvenilir bir seyahat ve göç sitesi.",
+      "long": "Seyahat ve göç hizmetleri için net ve güven veren bir web sitesi; yapılandırılmış hizmet sayfaları, basit başvuru akışları ve küresel, prestijli bir görsel dil."
+    },
+    "silveraura": {
+      "title": "SilverAura",
+      "tag": "Zamansız Zarafet",
+      "desc": "Her ayrıntının parlamasını sağlayan rafine bir mücevher mağazası.",
+      "long": "İnce mücevherler için minimal ve yüksek kontrastlı bir vitrin; büyük görseller, ince hareketler ve sakin tipografi işçiliği öne çıkarır."
+    },
+    "timelux": {
+      "title": "TimeLux",
+      "tag": "Lüks Saatler",
+      "desc": "Lüks saatler için cesur ve sinematik bir vitrin.",
+      "long": "Lüks saatler için dramatik ürün fotoğrafçılığı, ayrıntılı özellik yerleşimleri ve akıcı bir gezinme deneyimi sunan, koyu tonlu editoryal bir marka sitesi."
+    },
+    "khas": {
+      "title": "Khas Pasandan",
+      "tag": "Premium Parfüm",
+      "desc": "Premium parfümler için sıcak ve duyusal bir web sitesi.",
+      "long": "Parfüm ürünleri için altın tonlarında, atmosferik bir mağaza; sürükleyici görseller, net ürün anlatımı ve keşiften talebe giden basit bir yol."
+    },
+    "beauty": {
+      "title": "Beauty Meaning",
+      "tag": "Güzellik ve Bakım",
+      "desc": "Güzellik ve cilt bakım ürünleri için yumuşak ve modern bir web sitesi.",
+      "long": "Dokunsal bir renk paleti, temiz ürün ızgaraları ve davetkâr, kolay gezilen bir yerleşimle nazik ve modern bir güzellik ve bakım sitesi."
+    }
+  },
+  "skills": {
+    "html5": {
+      "name": "HTML5",
+      "desc": "Anlamsal ve erişilebilir yapı"
+    },
+    "css3": {
+      "name": "CSS3",
+      "desc": "Modern yerleşim ve hareket"
+    },
+    "javascript": {
+      "name": "JavaScript",
+      "desc": "Etkileşimli deneyimler"
+    },
+    "python": {
+      "name": "Python",
+      "desc": "Otomasyon ve betik yazımı"
+    },
+    "seo": {
+      "name": "SEO",
+      "desc": "Arama görünürlüğü ve hız"
+    },
+    "uiux": {
+      "name": "UI/UX",
+      "desc": "Kullanıcı odaklı tasarım"
+    },
+    "wordpress": {
+      "name": "WordPress",
+      "desc": "Esnek CMS web siteleri"
+    },
+    "aitools": {
+      "name": "Yapay Zekâ Araçları",
+      "desc": "Yapay zekâ destekli iş akışları"
+    }
+  },
+  "articles": {
+    "readMore": "Devamını Oku",
+    "published": "Yayın tarihi",
+    "back": "Makalelere dön",
+    "more": "Diğer makaleler",
+    "items": {
+      "ai-web": {
+        "title": "Modern Web Tasarımında Yapay Zekâ",
+        "desc": "Yapay zekâ, web sitelerinin tasarlanma ve inşa edilme biçimini nasıl değiştiriyor?",
+        "body": [
+          "Yapay zekâ, web tasarımında yaratıcı bir ortak haline geldi. Araştırmayı hızlandırıyor, yerleşim taslakları üretiyor ve eskiden günler süren fikirleri keşfetmeye yardımcı oluyor; zevk, strateji ve marka ise tasarımcının elinde kalıyor.",
+          "En iyi sonuçlar, yapay zekâ destekli iş akışlarını güçlü temellerle birleştirmekten gelir: net hiyerarşi, erişilebilir arayüzler ve hızlı performans. Yapay zekâ bir çarpandır; zanaatın yerini almaz."
+        ]
+      },
+      "frontend": {
+        "title": "Son Ön Yüz Geliştirme Trendleri",
+        "desc": "Ön yüz çalışmalarını bugün şekillendiren araçlar ve uygulamalar.",
+        "body": [
+          "Ön yüz geliştirme daha hızlı, daha sade ve daha erişilebilir deneyimlere doğru ilerliyor. Modern CSS, tarayıcıların yerel özellikleri ve daha hafif JavaScript, birçok projede ağır soyutlamaların yerini alıyor.",
+          "Başından itibaren performans bütçesine, bileşen odaklı düşünmeye ve erişilebilirliğe odaklanan ekipler, daha az yeniden işle daha iyi ürünler sunar."
+        ]
+      },
+      "seo": {
+        "title": "SEO ve Web Sitesi Performansı",
+        "desc": "Hız, yapı ve içerik kalitesi arama görünürlüğünü neden belirler?",
+        "body": [
+          "Arama görünürlüğü, hızlı ve iyi yapılandırılmış bir web sitesiyle başlar. Anlamsal HTML, optimize edilmiş görseller, net başlıklar ve anlamlı meta veriler hem insanların hem de arama motorlarının içeriğinizi anlamasına yardımcı olur.",
+          "Performans SEO'nun bir parçasıdır: hafif sayfalar, ertelenmiş medya yüklemesi ve temiz bir mobil deneyim ziyaretçileri ilgili tutar ve sıralamanızı sağlıklı korur."
+        ]
+      },
+      "design": {
+        "title": "Modern Web Sitesi Tasarım İlkeleri",
+        "desc": "Net, güzel ve etkili web siteleri için zamansız ilkeler.",
+        "body": [
+          "İyi tasarım, güzel olmadan önce nettir. Güçlü hiyerarşi, cömert boşluklar, tutarlı bileşenler ve amaca uygun renkler, ziyaretçiyi doğal olarak istediğiniz eyleme yönlendirir.",
+          "Başından itibaren her ekran ve her okuyucu için tasarlayın. Duyarlı yerleşimler, okunaklı tipografi ve erişilebilir kontrast, web sitesini her yerde seçkin gösterir."
+        ]
+      },
+      "future-ai": {
+        "title": "Yapay Zekânın Geleceği",
+        "desc": "Yapay zekâ nereye gidiyor ve üreticiler ile işletmeler için ne anlama geliyor?",
+        "body": [
+          "Yapay zekâ, bir yenilik olmaktan çıkıp gündelik bir altyapıya dönüşüyor. Onunla bilinçli çalışmayı öğrenen üreticiler ve işletmeler hız, içgörü ve yeni yaratıcı olanaklar kazanacak.",
+          "Gelecek, insan muhakemesini akıllı araçlarla birleştirenlerin; yapay zekâyı özgünlüğün yerini almak için değil, onu güçlendirmek için kullananların olacak."
+        ]
+      }
+    }
+  },
+  "pricing": {
+    "priceOnRequest": "Fiyat talep üzerine",
+    "cta": "Başlayın",
+    "popular": "En popüler",
+    "starter": {
+      "name": "Başlangıç",
+      "desc": "Başlamak için sade ve hızlı bir web sitesi.",
+      "features": [
+        "Tek sayfalık veya küçük web sitesi",
+        "Duyarlı tasarım",
+        "Temel SEO kurulumu",
+        "İletişim formu"
+      ]
+    },
+    "professional": {
+      "name": "Profesyonel",
+      "desc": "Markasını ileri taşımak isteyenler için eksiksiz ve özenli bir web sitesi.",
+      "features": [
+        "Özel çok sayfalı tasarım",
+        "Çok dilli destek",
+        "Gelişmiş SEO ve performans",
+        "İçerik yönetimi kurulumu"
+      ]
+    },
+    "custom": {
+      "name": "Özel Proje",
+      "desc": "Benzersiz gereksinimler için özel çözümler.",
+      "features": [
+        "Özel özellikler ve entegrasyonlar",
+        "Yapay zekâ destekli iş akışları",
+        "Özel planlama ve destek",
+        "Ölçeklenebilir mimari"
+      ]
+    }
+  },
+  "banner": {
+    "title": "Birlikte Harika Bir Şey İnşa Edelim",
+    "desc": "Bir sonraki projenize başlamaya hazır mısınız? Hemen bana ulaşın!",
+    "cta": "Bana Ulaşın"
+  },
+  "social": {
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "x": "X",
+    "whatsapp": "WhatsApp",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn",
+    "email": "E-posta"
+  },
+  "footer": {
+    "about": "AISITESAZ, Amirali Eftekharisisi'nin web tasarım ve geliştirme stüdyosudur — yapay zekânın gücüyle modern, yüksek performanslı web siteleri.",
+    "quick": "Hızlı Bağlantılar",
+    "services": "Hizmetler",
+    "serviceItems": [
+      "Web Sitesi Tasarımı",
+      "Ön Yüz Geliştirme",
+      "SEO Optimizasyonu",
+      "Yapay Zekâ Destekli İş Akışları"
+    ],
+    "contact": "İletişim",
+    "contactText": "Aklınızda bir proje mi var? Mesaj gönderin, konuşalım.",
+    "rights": "Tüm hakları saklıdır.",
+    "changeLang": "Dili değiştir"
+  },
+  "about": {
+    "eyebrow": "Hakkımda",
+    "title": "Yaratıcılık, kod ve yapay zekâ",
+    "p1": "Ben Amirali Eftekharisisi; güçlü bir görsel kimliğe sahip modern ve yüksek performanslı web siteleri geliştiren bir web tasarımcısı ve ön yüz geliştiricisiyim.",
+    "p2": "Tasarım odaklı düşünmeyi, temiz kodu ve yapay zekâ destekli iş akışlarını birleştirerek; kaliteden, erişilebilirlikten ve ayrıntıdan ödün vermeden seçkin dijital deneyimleri daha hızlı sunuyorum.",
+    "pillarsTitle": "Nasıl çalışırım",
+    "pillars": [
+      {
+        "title": "Tasarım",
+        "desc": "Net hiyerarşi ve özenli ayrıntılarla ayırt edici, marka odaklı arayüzler."
+      },
+      {
+        "title": "Kod",
+        "desc": "Her cihazda çalışan temiz, hızlı ve erişilebilir ön yüz kodu."
+      },
+      {
+        "title": "Zekâ",
+        "desc": "Keşfi hızlandıran, insan zevkini kontrolde tutan yapay zekâ araçları."
+      }
+    ],
+    "imageAlt": "Fütüristik bir yapay zekâ asistanının yanında çalışan web tasarımcısı"
+  },
+  "contactPage": {
+    "eyebrow": "İletişime geçin",
+    "title": "Projenizi konuşalım",
+    "desc": "Fikrinizi anlatın, size geri döneyim.",
+    "infoTitle": "İletişim bilgileri",
+    "infoText": "Başka bir kanalı mı tercih edersiniz? Aşağıdaki bağlantılardan bana ulaşabilirsiniz.",
+    "name": "Adınız",
+    "email": "E-posta adresi",
+    "subject": "Konu",
+    "message": "Mesaj",
+    "send": "Mesaj Gönder",
+    "errors": {
+      "required": "Bu alan zorunludur.",
+      "email": "Lütfen geçerli bir e-posta adresi girin.",
+      "short": "Lütfen en az 10 karakter yazın."
+    },
+    "success": "E-posta uygulamanız mesajınızla açıldı. Teşekkürler!",
+    "notConfigured": "İletişim kanalı henüz bağlanmadı. Lütfen bu sayfadaki sosyal medya bağlantılarını kullanın.",
+    "invalid": "Lütfen işaretli alanları düzeltin."
+  },
+  "notFound": {
+    "title": "Bulunamadı",
+    "desc": "Aradığınız sayfa mevcut değil.",
+    "cta": "Ana sayfaya dön"
+  }
+}

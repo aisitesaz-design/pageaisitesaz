@@ -1,0 +1,74 @@
+/* ============ Theme tokens ============ */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #050507;
+  --bg-2: #101015;
+  --burgundy: #7D002C;
+  --crimson: #E60046;
+  --neon: #FF174F;
+  --gold: #E9B85D;
+  --text: #F5F5F7;
+  --text-2: #B5B5C0;
+  --silver: rgba(214, 218, 228, .22);
+  --silver-strong: rgba(226, 230, 240, .42);
+  --glass: linear-gradient(145deg, rgba(34, 18, 26, .62), rgba(14, 12, 18, .58));
+  --glass-solid: #120c12;
+  --glass-border: rgba(214, 218, 228, .18);
+  --shadow: 0 24px 60px -24px rgba(0, 0, 0, .85), 0 0 0 1px rgba(255, 255, 255, .03) inset;
+  --glow: 0 0 32px -6px rgba(255, 23, 79, .55);
+  --header-bg: rgba(10, 6, 9, .55);
+  --header-bg-stuck: rgba(8, 5, 8, .82);
+  --input-bg: rgba(255, 255, 255, .04);
+  --grad-text: linear-gradient(95deg, #ff3d6e 0%, #E60046 45%, #E9B85D 120%);
+  --hero-shade: linear-gradient(90deg, rgba(5, 5, 7, .0) 0%, rgba(5, 5, 7, .0) 38%, rgba(5, 5, 7, .78) 72%, rgba(5, 5, 7, .94) 100%);
+  --hero-shade-rtl: linear-gradient(270deg, rgba(5, 5, 7, .0) 0%, rgba(5, 5, 7, .0) 38%, rgba(5, 5, 7, .78) 72%, rgba(5, 5, 7, .94) 100%);
+  --page-glow: radial-gradient(60rem 30rem at 85% -5%, rgba(230, 0, 70, .22), transparent 60%), radial-gradient(50rem 28rem at 0% 20%, rgba(125, 0, 44, .28), transparent 60%);
+  --map-opacity: .35;
+  --map-blend: screen;
+  --media-ring: rgba(255, 255, 255, .1);
+  --skill-tile: radial-gradient(circle at 50% 35%, rgba(255, 23, 79, .16), transparent 70%);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #F6F6F8;
+  --bg-2: #FFFFFF;
+  --burgundy: #79002C;
+  --crimson: #D90042;
+  --neon: #D90042;
+  --gold: #B58A46;
+  --text: #17171D;
+  --text-2: #656570;
+  --silver: #D9DCE2;
+  --silver-strong: #BFC4CE;
+  --glass: linear-gradient(145deg, rgba(255, 255, 255, .92), rgba(255, 255, 255, .72));
+  --glass-solid: #ffffff;
+  --glass-border: #D9DCE2;
+  --shadow: 0 18px 40px -22px rgba(30, 20, 40, .28), 0 1px 0 rgba(255, 255, 255, .9) inset;
+  --glow: 0 10px 30px -10px rgba(217, 0, 66, .45);
+  --header-bg: rgba(255, 255, 255, .62);
+  --header-bg-stuck: rgba(255, 255, 255, .9);
+  --input-bg: #ffffff;
+  --grad-text: linear-gradient(95deg, #79002C 0%, #D90042 60%, #B58A46 130%);
+  --hero-shade: linear-gradient(90deg, rgba(246, 246, 248, 0) 0%, rgba(246, 246, 248, 0) 40%, rgba(246, 246, 248, .86) 70%, rgba(246, 246, 248, .97) 100%);
+  --hero-shade-rtl: linear-gradient(270deg, rgba(246, 246, 248, 0) 0%, rgba(246, 246, 248, 0) 40%, rgba(246, 246, 248, .86) 70%, rgba(246, 246, 248, .97) 100%);
+  --page-glow: radial-gradient(60rem 30rem at 85% -5%, rgba(217, 0, 66, .09), transparent 60%), radial-gradient(50rem 28rem at 0% 20%, rgba(181, 138, 70, .14), transparent 60%);
+  --map-opacity: .16;
+  --map-blend: multiply;
+  --media-ring: rgba(23, 23, 29, .08);
+  --skill-tile: radial-gradient(circle at 50% 35%, rgba(217, 0, 66, .08), transparent 70%);
+}
+
+/* Light-theme specific refinements */
+:root[data-theme="light"] .footer { background: linear-gradient(180deg, #ffffff, #eceef2); }
+:root[data-theme="light"] .banner { background: linear-gradient(120deg, #79002C 0%, #a30038 55%, #D90042 100%); }
+:root[data-theme="light"] .gate__bg { background: radial-gradient(60rem 40rem at 50% 0%, rgba(217, 0, 66, .14), transparent 60%), #F6F6F8; }
+:root[data-theme="light"] .hero { background: #eceef2; color: #17171D; --text: #17171D; --text-2: #4a4a55; }
+:root[data-theme="light"] .hero__cube { top: 50%; bottom: auto; transform: translateY(-50%); mix-blend-mode: normal; aspect-ratio: 1; height: auto; width: min(24%, 22rem); background: radial-gradient(circle at 50% 40%, #2a0a14, #050507 72%); border-radius: 36px; border: 1px solid var(--silver-strong); box-shadow: 0 30px 60px -28px rgba(121, 0, 44, .55); overflow: hidden; right: 3%; }
+:root[data-theme="light"] .hero__scene { width: 52%; -webkit-mask-image: linear-gradient(90deg, #000 40%, transparent 92%); mask-image: linear-gradient(90deg, #000 40%, transparent 92%); }
+:root[data-theme="light"] .hero .btn--ghost { background: rgba(255, 255, 255, .85); color: #17171D; border-color: #BFC4CE; }
+:root[data-theme="light"] .hero__shade { background: radial-gradient(40rem 26rem at 80% 35%, rgba(217, 0, 66, .08), transparent 70%), linear-gradient(180deg, transparent 75%, var(--bg) 100%); }
+:root[data-theme="light"] .stat__num { color: var(--burgundy); }
+:root[data-theme="light"] .pcard__tag { background: rgba(255, 255, 255, .9); color: var(--burgundy); }
+:root[data-theme="light"] .plan--featured { box-shadow: 0 24px 60px -24px rgba(217, 0, 66, .45); }

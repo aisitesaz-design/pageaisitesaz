@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "code": "en",
+    "dir": "ltr",
+    "native": "English",
+    "label": "English",
+    "dateLocale": "en-US"
+  },
+  "site": {
+    "brand": "AISITESAZ",
+    "tagline": "Web Design & Development",
+    "slogan": "Web Designer with Artificial Intelligence"
+  },
+  "page": {
+    "home": {
+      "title": "AISITESAZ — Web Designer with Artificial Intelligence",
+      "desc": "Premium web design and front-end development by Amirali Eftekharisisi — modern, high-performance websites powered by AI."
+    },
+    "about": {
+      "title": "About — AISITESAZ",
+      "desc": "Meet Amirali Eftekharisisi, a web designer and front-end developer who combines creativity, code and artificial intelligence."
+    },
+    "portfolio": {
+      "title": "Portfolio — AISITESAZ",
+      "desc": "Selected website projects: restaurant, travel, jewelry, luxury watches, fragrance and beauty."
+    },
+    "skills": {
+      "title": "Skills — AISITESAZ",
+      "desc": "HTML5, CSS3, JavaScript, Python, SEO, UI/UX, WordPress and AI tools."
+    },
+    "articles": {
+      "title": "Articles — AISITESAZ",
+      "desc": "Insights on AI, front-end development, SEO and modern web design."
+    },
+    "contact": {
+      "title": "Contact — AISITESAZ",
+      "desc": "Let's build something amazing together. Get in touch to start your next project."
+    },
+    "project": {
+      "title": "Project — AISITESAZ",
+      "desc": "Project details."
+    },
+    "article": {
+      "title": "Article — AISITESAZ",
+      "desc": "Article details."
+    }
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "menu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Change language",
+    "theme": "Toggle dark and light theme",
+    "toDark": "Switch to dark theme",
+    "toLight": "Switch to light theme",
+    "home": "AISITESAZ — home",
+    "mainNav": "Main navigation",
+    "social": "Social media links",
+    "selected": "Selected",
+    "flag": "Flag"
+  },
+  "gate": {
+    "title": "Choose your language",
+    "subtitle": "Select the language you would like to browse the website in.",
+    "continue": "Continue",
+    "hint": "You can change the language at any time from the header."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "skills": "Skills",
+    "articles": "Articles",
+    "contact": "Contact",
+    "talk": "Let's Talk"
+  },
+  "hero": {
+    "eyebrow": "CREATIVE MINDS • SMART SOLUTIONS",
+    "hi": "Hi, I'm",
+    "name": "Amirali Eftekharisisi",
+    "title": "Web Designer & Front-End Developer",
+    "desc": "Crafting modern, high-performance websites with the power of AI and the latest technologies.",
+    "cta1": "View My Portfolio",
+    "cta2": "Learn More",
+    "alt": "A web designer and a futuristic AI robot assistant in a dark workspace overlooking a night city, beside a glowing glass AISITESAZ display"
+  },
+  "stats": {
+    "clients": "Worldwide Clients",
+    "projects": "Completed Projects",
+    "years": "Years of Experience",
+    "satisfaction": "Client Satisfaction"
+  },
+  "sections": {
+    "portfolio": {
+      "eyebrow": "Selected work",
+      "title": "My Portfolio",
+      "desc": "A selection of websites crafted with a focus on identity, performance and detail.",
+      "all": "View All Projects"
+    },
+    "skills": {
+      "eyebrow": "Expertise",
+      "title": "Skills & Technologies",
+      "desc": "The tools and disciplines I use to turn ideas into polished digital products.",
+      "all": "Explore All Skills",
+      "level": "Proficiency"
+    },
+    "articles": {
+      "eyebrow": "Journal",
+      "title": "Latest Articles",
+      "desc": "Notes on AI, front-end development, SEO and modern design.",
+      "all": "View All Articles"
+    },
+    "pricing": {
+      "eyebrow": "Services & pricing",
+      "title": "Choose Your Package",
+      "desc": "Flexible options for every stage of your project."
+    },
+    "social": {
+      "eyebrow": "Stay connected",
+      "title": "Follow Me",
+      "desc": "Find me on your favorite platforms."
+    }
+  },
+  "project": {
+    "view": "View Project",
+    "back": "Back to portfolio",
+    "category": "Category",
+    "overview": "Overview",
+    "delivered": "What was delivered",
+    "deliveredItems": [
+      "Visual identity and layout design",
+      "Responsive front-end development",
+      "Performance and SEO foundations"
+    ],
+    "note": "The visual shown is an art-directed representation of this project category, not a literal screenshot of the live website.",
+    "cta": "Start a similar project",
+    "more": "More projects"
+  },
+  "projects": {
+    "lazat": {
+      "title": "Lazat Ta'amha",
+      "tag": "Restaurant",
+      "desc": "An appetizing restaurant website with an elegant menu and online presence.",
+      "long": "A warm, premium restaurant experience: a rich visual menu, reservation-ready layout and a typographic system that makes every dish feel special — fast on every device."
+    },
+    "travel": {
+      "title": "Your World Awaits",
+      "tag": "Travel & Immigration",
+      "desc": "A trustworthy travel and immigration website that guides visitors step by step.",
+      "long": "A clear, confidence-building website for travel and immigration services, with structured service pages, simple inquiry flows and a global, premium visual tone."
+    },
+    "silveraura": {
+      "title": "SilverAura",
+      "tag": "Timeless Elegance",
+      "desc": "A refined jewelry storefront that lets every detail sparkle.",
+      "long": "A minimal, high-contrast showcase for fine jewelry where large imagery, subtle motion and calm typography put the craftsmanship first."
+    },
+    "timelux": {
+      "title": "TimeLux",
+      "tag": "Luxury Watches",
+      "desc": "A bold, cinematic showcase for luxury timepieces.",
+      "long": "A dark, editorial brand site for luxury watches with dramatic product photography, detailed specification layouts and a smooth, premium browsing flow."
+    },
+    "khas": {
+      "title": "Khas Pasandan",
+      "tag": "Premium Fragrance",
+      "desc": "A warm, sensory website for premium fragrances.",
+      "long": "A golden, atmospheric storefront for fragrance products with immersive imagery, clear product storytelling and a simple path from discovery to inquiry."
+    },
+    "beauty": {
+      "title": "Beauty Meaning",
+      "tag": "Beauty & Care",
+      "desc": "A soft, modern website for beauty and skincare products.",
+      "long": "A gentle and modern beauty and care website with a tactile color palette, clean product grids and an inviting, easy-to-browse layout."
+    }
+  },
+  "skills": {
+    "html5": {
+      "name": "HTML5",
+      "desc": "Semantic, accessible structure"
+    },
+    "css3": {
+      "name": "CSS3",
+      "desc": "Modern layouts and motion"
+    },
+    "javascript": {
+      "name": "JavaScript",
+      "desc": "Interactive experiences"
+    },
+    "python": {
+      "name": "Python",
+      "desc": "Automation and scripting"
+    },
+    "seo": {
+      "name": "SEO",
+      "desc": "Search visibility and speed"
+    },
+    "uiux": {
+      "name": "UI/UX",
+      "desc": "User-centered design"
+    },
+    "wordpress": {
+      "name": "WordPress",
+      "desc": "Flexible CMS websites"
+    },
+    "aitools": {
+      "name": "AI Tools",
+      "desc": "AI-powered workflows"
+    }
+  },
+  "articles": {
+    "readMore": "Read More",
+    "published": "Published",
+    "back": "Back to articles",
+    "more": "More articles",
+    "items": {
+      "ai-web": {
+        "title": "AI in Modern Web Design",
+        "desc": "How artificial intelligence is reshaping the way websites are designed and built.",
+        "body": [
+          "Artificial intelligence has become a creative partner in web design. It speeds up research, drafts layouts and helps explore ideas that once took days — while the designer stays in charge of taste, strategy and brand.",
+          "The best results come from combining AI-assisted workflows with strong fundamentals: clear hierarchy, accessible interfaces and fast performance. AI is a multiplier, not a replacement for craft."
+        ]
+      },
+      "frontend": {
+        "title": "Latest Front-End Development Trends",
+        "desc": "The tools and practices shaping front-end work right now.",
+        "body": [
+          "Front-end development keeps moving toward faster, simpler and more accessible experiences. Modern CSS, native browser features and lighter JavaScript are replacing heavy abstractions in many projects.",
+          "Teams that focus on performance budgets, component thinking and accessibility from day one ship better products with less rework."
+        ]
+      },
+      "seo": {
+        "title": "SEO and Website Performance",
+        "desc": "Why speed, structure and content quality drive search visibility.",
+        "body": [
+          "Search visibility starts with a fast, well-structured website. Semantic HTML, optimized images, clear headings and meaningful metadata help both people and search engines understand your content.",
+          "Performance is part of SEO: lightweight pages, lazy-loaded media and a clean mobile experience keep visitors engaged and rankings healthy."
+        ]
+      },
+      "design": {
+        "title": "Modern Website Design Principles",
+        "desc": "Timeless principles for clear, beautiful and effective websites.",
+        "body": [
+          "Great design is clear before it is beautiful. Strong hierarchy, generous spacing, consistent components and purposeful color guide visitors naturally toward the action you want.",
+          "Design for every screen and every reader from the start. Responsive layouts, readable typography and accessible contrast make a website feel premium everywhere."
+        ]
+      },
+      "future-ai": {
+        "title": "The Future of Artificial Intelligence",
+        "desc": "Where AI is heading and what it means for creators and businesses.",
+        "body": [
+          "Artificial intelligence is moving from novelty to everyday infrastructure. Creators and businesses that learn to work with it thoughtfully will gain speed, insight and new creative possibilities.",
+          "The future belongs to people who pair human judgment with intelligent tools — using AI to amplify originality rather than replace it."
+        ]
+      }
+    }
+  },
+  "pricing": {
+    "priceOnRequest": "Price on request",
+    "cta": "Get Started",
+    "popular": "Most popular",
+    "starter": {
+      "name": "Starter",
+      "desc": "A clean, fast website for getting started.",
+      "features": [
+        "Single-page or small website",
+        "Responsive design",
+        "Basic SEO setup",
+        "Contact form"
+      ]
+    },
+    "professional": {
+      "name": "Professional",
+      "desc": "A complete, polished website for brands ready to elevate their presence.",
+      "features": [
+        "Multi-page custom design",
+        "Multilingual support",
+        "Advanced SEO and performance",
+        "Content management setup"
+      ]
+    },
+    "custom": {
+      "name": "Custom Project",
+      "desc": "Tailored solutions for unique requirements.",
+      "features": [
+        "Custom features and integrations",
+        "AI-powered workflows",
+        "Dedicated planning and support",
+        "Scalable architecture"
+      ]
+    }
+  },
+  "banner": {
+    "title": "Let's Build Something Amazing Together",
+    "desc": "Ready to start your next project? Contact me now!",
+    "cta": "Contact Me"
+  },
+  "social": {
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "x": "X",
+    "whatsapp": "WhatsApp",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn",
+    "email": "Email"
+  },
+  "footer": {
+    "about": "AISITESAZ is the web design and development studio of Amirali Eftekharisisi — modern, high-performance websites powered by AI.",
+    "quick": "Quick Links",
+    "services": "Services",
+    "serviceItems": [
+      "Website Design",
+      "Front-End Development",
+      "SEO Optimization",
+      "AI-Powered Workflows"
+    ],
+    "contact": "Contact",
+    "contactText": "Have a project in mind? Send a message and let's talk.",
+    "rights": "All rights reserved.",
+    "changeLang": "Change language"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Creativity, code and artificial intelligence",
+    "p1": "I'm Amirali Eftekharisisi, a web designer and front-end developer who builds modern, high-performance websites with a strong visual identity.",
+    "p2": "I combine design thinking, clean code and AI-assisted workflows to deliver premium digital experiences faster — without compromising on quality, accessibility or detail.",
+    "pillarsTitle": "How I work",
+    "pillars": [
+      {
+        "title": "Design",
+        "desc": "Distinctive, brand-driven interfaces with clear hierarchy and premium detail."
+      },
+      {
+        "title": "Code",
+        "desc": "Clean, fast and accessible front-end code that works on every device."
+      },
+      {
+        "title": "Intelligence",
+        "desc": "AI tools that speed up exploration while keeping human taste in control."
+      }
+    ],
+    "imageAlt": "Web designer working beside a futuristic AI assistant"
+  },
+  "contactPage": {
+    "eyebrow": "Get in touch",
+    "title": "Let's talk about your project",
+    "desc": "Tell me about your idea and I'll get back to you.",
+    "infoTitle": "Contact information",
+    "infoText": "Prefer another channel? Reach me through any of the links below.",
+    "name": "Your name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "short": "Please write at least 10 characters."
+    },
+    "success": "Your email app has been opened with your message. Thank you!",
+    "notConfigured": "The contact channel has not been connected yet. Please use the social links on this page.",
+    "invalid": "Please correct the highlighted fields."
+  },
+  "notFound": {
+    "title": "Not found",
+    "desc": "The page you are looking for does not exist.",
+    "cta": "Back to home"
+  }
+}
